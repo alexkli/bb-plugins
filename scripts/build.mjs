@@ -9,6 +9,7 @@ const root = join(import.meta.dirname, "..");
 const CATEGORIES = {
   "agents-and-providers": ["Agents & Providers", "Add, choose, configure, route, or coordinate who runs a thread."],
   "thread-management": ["Thread Management", "Find, identify, organize, or archive threads."],
+  "thread-content": ["Thread Content", "Change what people see or do inside an open thread."],
   utilities: ["Utilities", "Small tools that make bb quicker to use."],
 };
 
@@ -34,7 +35,7 @@ const doc = {
   schemaVersion: 2,
   name: "alexkli",
   displayName: "alexkli's bb plugins",
-  description: "Claude Code on Amazon Bedrock and GitHub Copilot, small bb helpers and a cozy pixel-art office, by Alexander Klimetschek.",
+  description: "Claude Code on Amazon Bedrock and GitHub Copilot, small bb helpers, per-thread notes and a cozy pixel-art office, by Alexander Klimetschek.",
   categories: used.map((id) => ({ id, displayName: CATEGORIES[id][0], description: CATEGORIES[id][1] })),
   plugins,
 };

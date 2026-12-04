@@ -3,7 +3,7 @@
   "schemaVersion": 2,
   "name": "alexkli",
   "displayName": "alexkli's bb plugins",
-  "description": "Claude Code on Amazon Bedrock and GitHub Copilot, small bb helpers and a cozy pixel-art office, by Alexander Klimetschek.",
+  "description": "Claude Code on Amazon Bedrock and GitHub Copilot, small bb helpers, per-thread notes and a cozy pixel-art office, by Alexander Klimetschek.",
   "categories": [
     {
       "id": "agents-and-providers",
@@ -19,6 +19,11 @@
       "id": "themes-and-appearance",
       "displayName": "Themes & Appearance",
       "description": "Personalize how bb looks and feels."
+    },
+    {
+      "id": "thread-content",
+      "displayName": "Thread Content",
+      "description": "Change what people see or do inside an open thread."
     }
   ],
   "plugins": [
@@ -256,6 +261,37 @@
         "https://raw.githubusercontent.com/alexkli/bb-plugin-thread-badges/v1.0.0/docs/marketplace-screenshot.png"
       ],
       "overview": "## What you get\n\n- The **branch** of the thread's environment, read live from bb's Git plugin. It is hidden on the default branch unless you turn that off.\n- The **pull request** number, with an icon colored by state: open green, draft gray, merged purple, closed red.\n- A status glyph on open pull requests: ✕ for failing checks, requested changes or conflicts, • for running checks, ✓ for ready to merge.\n- Hover for the title, review state and check counts.\n\n## Requirements\n\nThe metadata line under thread titles is a bb experiment. Turn it on with:\n\n```sh\nbb settings experiment threadRowMetadata true\nbb thread-list prefs set showRowMetadata true\n```\n\nPull request data comes from bb's GitHub PR Status plugin.\n\n## Good to know\n\nWhere the plugin shows a pull request, it hides bb's own PR badge on that row. That relies on bb's sidebar markup, so a bb update could bring the duplicate back."
+    },
+    {
+      "id": "thread-notes",
+      "displayName": "Thread Notes",
+      "description": "Keep your own notes and todos beside each thread, in its side panel. Markdown renders live, ⌘⇧L turns lines into a checklist, and every change saves on its own. It adds one Notes tab and nothing else: no buttons, menus or floating windows. Agents never see your notes.",
+      "icon": "Edit",
+      "tags": [
+        "notes",
+        "todo",
+        "checklist",
+        "markdown",
+        "scratchpad",
+        "side-panel"
+      ],
+      "author": {
+        "name": "Alexander Klimetschek",
+        "github": "alexkli",
+        "url": "https://github.com/alexkli"
+      },
+      "category": "thread-content",
+      "source": {
+        "git": {
+          "url": "https://github.com/alexkli/bb-plugin-thread-notes.git",
+          "range": "^0.1.0"
+        }
+      },
+      "screenshots": [
+        "https://raw.githubusercontent.com/alexkli/bb-plugin-thread-notes/v0.1.0/docs/screenshot-notes.png",
+        "https://raw.githubusercontent.com/alexkli/bb-plugin-thread-notes/v0.1.0/docs/screenshot-shortcuts.png"
+      ],
+      "overview": "## What you get\n\n- A **Notes** tab in every thread's side panel, with one note per thread.\n- Live markdown: headings, bold, italic, strikethrough, lists, links, quotes,\n  code and `- [ ]` checkboxes render as you type. Click a checkbox to tick it.\n- Keyboard shortcuts: ⌘⇧L turns lines into a checklist or back, ⌘↩ ticks the\n  item under the cursor, and ⌘B, ⌘I, ⌘⇧X and ⌘⇧K format text. The **?** in\n  the panel header lists them.\n- Automatic saving shortly after you stop typing, kept in sync across open bb\n  windows.\n\n## What it leaves out\n\nThere are no top-bar buttons, text-selection or composer menu entries,\nfloating windows or app-wide shortcuts. The side panel tab is the only thing\nit adds.\n\n## How it works\n\nEach thread's notes are stored in this plugin's own storage on your bb\nserver, so nothing leaves the machine. Agents can't read them. Deleting a\nthread deletes its notes; archiving it keeps them."
     }
   ]
 }
