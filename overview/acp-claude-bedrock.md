@@ -1,6 +1,6 @@
 ## What you get
 
-- **Claude Code (Bedrock ACP)** as a provider in the model picker. Threads run Claude Code through the ACP adapter and bill your AWS account instead of a Claude subscription. Forks and side chats work.
+- **Claude Code on Amazon Bedrock (ACP)** as a provider in the model picker. Threads run Claude Code through the ACP adapter and bill your AWS account instead of a Claude subscription. Forks and side chats work.
 - Setup in the plugin settings, grouped like bb's own Claude Code provider screen: **AWS Bedrock** (Bedrock API key stored in a 0600 secret file the agent reads it from, AWS region, AWS profile) and **Usage** (monthly budget and price factor). Removing the plugin removes the key.
 - **Estimated spend** in the Provider usage panel and footer: this month and today, against a monthly budget you set.
 - A **price factor** for negotiated Bedrock pricing, for the cost bb shows in each thread and for the usage entry.
