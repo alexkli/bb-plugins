@@ -1,7 +1,7 @@
 {
   "id": "acp-claude-bedrock",
   "displayName": "Claude Code on Amazon Bedrock (ACP)",
-  "description": "Run Claude Code over ACP on your AWS Bedrock account, set up from the plugin settings with your Bedrock API key. Forks and side chats work. In Accept Edits, Bash runs in Claude Code's sandbox, as with bb's own Claude Code provider, and /compact works. In plan mode the plan opens in the side panel and Claude waits for your go-ahead, even in Full Access. Estimated spend shows in the provider usage panel against a monthly budget. Requires Node.js and Amazon Bedrock access.",
+  "description": "Experimental. Run Claude Code over ACP on your AWS Bedrock account, set up from the plugin settings with your Bedrock API key. Forks and side chats work. In Accept Edits, Bash runs in Claude Code's sandbox, as with bb's own Claude Code provider, and /compact works. In plan mode the plan opens in the side panel and Claude waits for your go-ahead, even in Full Access. Estimated spend shows in the provider usage panel against a monthly budget. Requires Node.js and Amazon Bedrock access.",
   "icon": {
     "url": "https://raw.githubusercontent.com/alexkli/bb-plugin-acp-claude-bedrock/v1.1.0/assets/logo.svg"
   },

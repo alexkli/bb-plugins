@@ -1,3 +1,5 @@
+> **Experimental.** This ACP variant is a work in progress and may change or break between releases. For everyday use, see [Claude Code on Amazon Bedrock](https://github.com/alexkli/bb-plugin-claude-bedrock).
+
 ## What you get
 
 - **Claude Code on Amazon Bedrock (ACP)** as a provider in the model picker. Threads run Claude Code through the ACP adapter and bill your AWS account instead of a Claude subscription. Forks and side chats work.
