@@ -9,6 +9,7 @@ const root = join(import.meta.dirname, "..");
 const CATEGORIES = {
   "agents-and-providers": ["Agents & Providers", "Add, choose, configure, route, or coordinate who runs a thread."],
   "thread-management": ["Thread Management", "Find, identify, organize, or archive threads."],
+  "themes-and-appearance": ["Themes & Appearance", "Personalize how bb looks and feels."],
   "thread-content": ["Thread Content", "Change what people see or do inside an open thread."],
   utilities: ["Utilities", "Small tools that make bb quicker to use."],
 };
