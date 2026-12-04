@@ -16,14 +16,14 @@
       "description": "Find, identify, organize, or archive threads."
     },
     {
-      "id": "themes-and-appearance",
-      "displayName": "Themes & Appearance",
-      "description": "Personalize how bb looks and feels."
-    },
-    {
       "id": "thread-content",
       "displayName": "Thread Content",
       "description": "Change what people see or do inside an open thread."
+    },
+    {
+      "id": "themes-and-appearance",
+      "displayName": "Themes & Appearance",
+      "description": "Personalize how bb looks and feels."
     }
   ],
   "plugins": [
@@ -204,6 +204,37 @@
       "overview": "## What you get\n\n- A full-panel **pixel-art office** where every thread is a little worker. Where it is tells you what it's doing: busy threads at their desks, planners at the whiteboard, threads that need you in the waiting room, idle ones in the kitchen or lounge. One click puts a name tag over everyone, solid for unread and outlined for read.\n- **Office life**: idle agents get together for coffee, a hallway chat, ping-pong or darts, with comic speech bubbles about tech news, small talk or what their thread did. They have lunch together after noon (pizza, sushi, burgers, tacos or ramen delivered, or a lunchbox). Someone occasionally gets a (harmless) shock in the server room, and a technician comes round to fix things, up a ladder if need be. At the mountain cabin they take the chairlift up and ski down together.\n- **Plans for your review** are presented at the whiteboard in the glass meeting room. When you're writing a prompt for a thread, it sits in your office going over documents with you.\n- **Thirteen sceneries**, one click away: the classic office, neon city streets, tents among the redwoods, a surf villa, a New York penthouse, a dusty forgotten annex, a school, a startup house, a mountain cabin, a villain's lair in a volcano, a spaceship, a coffee shop, and a home office where everyone works from home and meets on video calls. Each with its own floor plan, pets, visitors and things to click; same people and events, different world.\n- **A short tour** the first time you open it, one thing at a time; take it again from the sticky-note legend.\n- Desks furnished by **model** (Opus, Sonnet, Haiku, GPT/Codex) with flat screens, the odd retro CRT and a Vision Pro or two, chairs by provider, and a shirt badge for what the thread is about.\n- The office **remembers what you last saw**: coming back, only threads whose state changed get up and walk.\n- A **home screen on the wall**: every enabled provider's usage on a pinboard, a calendar, a status light board, and a big TV with office news and live head counts, the office weather, tech headlines (Hacker News, Lobsters, Techmeme, The Verge, Ars Technica, DEV, Slashdot, the GitHub Blog, a mix, or any RSS or Atom feed) and, if you use the Work Dashboard plugin, your inbox.\n- **Life in the office**: Biscuit the dog, Pixel the cat, a roomba, fish, a cleaning crew in the evening, a night guard, a glowing server room with an AI cluster, day and night with your clock, and your **real local weather** outside the windows.\n- **Office events** for idle threads (parties, cake, karaoke, cornhole, darts, kids day…) and **festivals** through the year with decorations and their own party: snow day, Lunar New Year, Valentine's Day, Carnival, St. Patrick's Day, Holi, Easter, Maifest, summer, Oktoberfest, Halloween, Diwali, Laternenfest, Thanksgiving and the holidays.\n- Lots to **click**, with synthesized sounds: the espresso machine, vending machine, piano, dartboard, plants, the globe, the couch, your own desk (whistles for the dog), and the windows (birds, crickets, rain, a foghorn…). Sound, scenery and the buddy live behind the gear at the top right. And every scenery hides a few easter eggs of its own for you to find.\n- An **office buddy** that strolls in a corner of bb wherever you are (inside a thread, as that thread's figure), counting the threads with news since you last looked; the rail icon shows the same count.\n- Fits any panel, even a phone held upright, and stays light: it pauses when off screen.\n\n## Good to know\n\n- Outside requests: the tech news source you picked for the TECH channel (at most every 20 minutes; `techNews false` turns it off), and the weather from Open-Meteo for your approximate location from your IP via geojs.io, or a place you set (`weather false` turns it off).\n- Usage notes come from plugins that publish provider usage (most provider plugins do).\n- Lunar New Year, Diwali and Holi dates are looked up through 2030.\n- Furniture sprites from Pixel Agents (MIT)."
     },
     {
+      "id": "quick-notes",
+      "displayName": "Quick Notes",
+      "description": "Keep your own notes and todos beside each thread, in its side panel. Markdown renders live, ⌘⇧L turns lines into a checklist, and every change saves on its own. It adds one Notes tab and nothing else: no buttons, menus or floating windows. Agents never see your notes.",
+      "icon": "Edit",
+      "tags": [
+        "notes",
+        "todo",
+        "checklist",
+        "markdown",
+        "scratchpad",
+        "side-panel"
+      ],
+      "author": {
+        "name": "Alexander Klimetschek",
+        "github": "alexkli",
+        "url": "https://github.com/alexkli"
+      },
+      "category": "thread-content",
+      "source": {
+        "git": {
+          "url": "https://github.com/alexkli/bb-plugin-quick-notes.git",
+          "range": "^0.2.0"
+        }
+      },
+      "screenshots": [
+        "https://raw.githubusercontent.com/alexkli/bb-plugin-quick-notes/v0.2.0/docs/screenshot-notes.png",
+        "https://raw.githubusercontent.com/alexkli/bb-plugin-quick-notes/v0.2.0/docs/screenshot-shortcuts.png"
+      ],
+      "overview": "## What you get\n\n- A **Notes** tab in every thread's side panel, with one note per thread.\n- Live markdown: headings, bold, italic, strikethrough, lists, links, quotes,\n  code and `- [ ]` checkboxes render as you type. Click a checkbox to tick it.\n- Keyboard shortcuts: ⌘⇧L turns lines into a checklist or back, ⌘↩ ticks the\n  item under the cursor, and ⌘B, ⌘I, ⌘⇧X and ⌘⇧K format text. The **?** in\n  the panel header lists them.\n- Automatic saving shortly after you stop typing, kept in sync across open bb\n  windows.\n\n## What it leaves out\n\nThere are no top-bar buttons, text-selection or composer menu entries,\nfloating windows or app-wide shortcuts. The side panel tab is the only thing\nit adds.\n\n## How it works\n\nEach thread's notes are stored in this plugin's own storage on your bb\nserver, so nothing leaves the machine. Agents can't read them. Deleting a\nthread deletes its notes; archiving it keeps them."
+    },
+    {
       "id": "settings-shortcuts",
       "displayName": "Settings Shortcuts",
       "description": "Open any bb Settings page in one click from the sidebar footer. Pick built-in sections, plugin pages or project settings and put them in your order. It opens Settings pages through bb's URLs, so a bb update can break it until the plugin is updated.",
@@ -261,37 +292,6 @@
         "https://raw.githubusercontent.com/alexkli/bb-plugin-thread-badges/v1.0.0/docs/marketplace-screenshot.png"
       ],
       "overview": "## What you get\n\n- The **branch** of the thread's environment, read live from bb's Git plugin. It is hidden on the default branch unless you turn that off.\n- The **pull request** number, with an icon colored by state: open green, draft gray, merged purple, closed red.\n- A status glyph on open pull requests: ✕ for failing checks, requested changes or conflicts, • for running checks, ✓ for ready to merge.\n- Hover for the title, review state and check counts.\n\n## Requirements\n\nThe metadata line under thread titles is a bb experiment. Turn it on with:\n\n```sh\nbb settings experiment threadRowMetadata true\nbb thread-list prefs set showRowMetadata true\n```\n\nPull request data comes from bb's GitHub PR Status plugin.\n\n## Good to know\n\nWhere the plugin shows a pull request, it hides bb's own PR badge on that row. That relies on bb's sidebar markup, so a bb update could bring the duplicate back."
-    },
-    {
-      "id": "thread-notes",
-      "displayName": "Thread Notes",
-      "description": "Keep your own notes and todos beside each thread, in its side panel. Markdown renders live, ⌘⇧L turns lines into a checklist, and every change saves on its own. It adds one Notes tab and nothing else: no buttons, menus or floating windows. Agents never see your notes.",
-      "icon": "Edit",
-      "tags": [
-        "notes",
-        "todo",
-        "checklist",
-        "markdown",
-        "scratchpad",
-        "side-panel"
-      ],
-      "author": {
-        "name": "Alexander Klimetschek",
-        "github": "alexkli",
-        "url": "https://github.com/alexkli"
-      },
-      "category": "thread-content",
-      "source": {
-        "git": {
-          "url": "https://github.com/alexkli/bb-plugin-thread-notes.git",
-          "range": "^0.1.0"
-        }
-      },
-      "screenshots": [
-        "https://raw.githubusercontent.com/alexkli/bb-plugin-thread-notes/v0.1.0/docs/screenshot-notes.png",
-        "https://raw.githubusercontent.com/alexkli/bb-plugin-thread-notes/v0.1.0/docs/screenshot-shortcuts.png"
-      ],
-      "overview": "## What you get\n\n- A **Notes** tab in every thread's side panel, with one note per thread.\n- Live markdown: headings, bold, italic, strikethrough, lists, links, quotes,\n  code and `- [ ]` checkboxes render as you type. Click a checkbox to tick it.\n- Keyboard shortcuts: ⌘⇧L turns lines into a checklist or back, ⌘↩ ticks the\n  item under the cursor, and ⌘B, ⌘I, ⌘⇧X and ⌘⇧K format text. The **?** in\n  the panel header lists them.\n- Automatic saving shortly after you stop typing, kept in sync across open bb\n  windows.\n\n## What it leaves out\n\nThere are no top-bar buttons, text-selection or composer menu entries,\nfloating windows or app-wide shortcuts. The side panel tab is the only thing\nit adds.\n\n## How it works\n\nEach thread's notes are stored in this plugin's own storage on your bb\nserver, so nothing leaves the machine. Agents can't read them. Deleting a\nthread deletes its notes; archiving it keeps them."
     }
   ]
 }

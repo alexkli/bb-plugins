@@ -1,0 +1,31 @@
+{
+  "id": "quick-notes",
+  "displayName": "Quick Notes",
+  "description": "Keep your own notes and todos beside each thread, in its side panel. Markdown renders live, ⌘⇧L turns lines into a checklist, and every change saves on its own. It adds one Notes tab and nothing else: no buttons, menus or floating windows. Agents never see your notes.",
+  "icon": "Edit",
+  "tags": [
+    "notes",
+    "todo",
+    "checklist",
+    "markdown",
+    "scratchpad",
+    "side-panel"
+  ],
+  "author": {
+    "name": "Alexander Klimetschek",
+    "github": "alexkli",
+    "url": "https://github.com/alexkli"
+  },
+  "category": "thread-content",
+  "source": {
+    "git": {
+      "url": "https://github.com/alexkli/bb-plugin-quick-notes.git",
+      "range": "^0.2.0"
+    }
+  },
+  "screenshots": [
+    "https://raw.githubusercontent.com/alexkli/bb-plugin-quick-notes/v0.2.0/docs/screenshot-notes.png",
+    "https://raw.githubusercontent.com/alexkli/bb-plugin-quick-notes/v0.2.0/docs/screenshot-shortcuts.png"
+  ],
+  "overview": "./overview/quick-notes.md"
+}
