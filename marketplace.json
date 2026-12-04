@@ -266,7 +266,7 @@
     {
       "id": "settings-shortcuts",
       "displayName": "Settings Shortcuts",
-      "description": "Open any bb Settings page in one click from the sidebar footer. Pick built-in sections, plugin pages or project settings and put them in your order. It opens Settings pages through bb's URLs, so a bb update can break it until the plugin is updated.",
+      "description": "Open any bb Settings section in one click from the sidebar footer. Pick from General, Providers, Appearance, Projects and the other built-in sections and put them in your order. It uses bb's plugin API for this, so it keeps working when bb changes its Settings pages.",
       "icon": "Zap",
       "tags": [
         "settings",
@@ -288,10 +288,10 @@
         }
       },
       "screenshots": [
-        "https://raw.githubusercontent.com/alexkli/bb-plugin-settings-shortcuts/v1.0.0/docs/footer.png",
-        "https://raw.githubusercontent.com/alexkli/bb-plugin-settings-shortcuts/v1.0.0/docs/settings.png"
+        "https://raw.githubusercontent.com/alexkli/bb-plugin-settings-shortcuts/v1.1.0/docs/footer.png",
+        "https://raw.githubusercontent.com/alexkli/bb-plugin-settings-shortcuts/v1.1.0/docs/settings.png"
       ],
-      "overview": "## What you get\n\n- One icon per page in the sidebar footer. Click it and bb opens that Settings page.\n- Providers and Projects by default. You can add any built-in Settings section, any enabled plugin's settings page or any project's settings.\n- A settings page to choose and reorder the icons, with a filter over all pages.\n\n## Good to know\n\n- bb shows only a few plugin icons in the footer. The rest go into its More footer actions menu, in your order.\n- Choices are stored per client, so the desktop app and a remote browser keep separate lists.\n- After a change, the window reloads once, because bb registers footer items when the app loads.\n- The plugin opens Settings URLs directly, since the plugin SDK has no route API. A bb update that changes Settings routes may need a plugin update."
+      "overview": "## What you get\n\n- One icon per section in the sidebar footer. Click it and bb opens that Settings section.\n- Providers and Projects by default. You can add any of bb's built-in Settings sections.\n- A settings page to choose and reorder the icons, with a filter over all sections.\n\n## Good to know\n\n- bb shows only a few plugin icons in the footer. The rest go into its More footer actions menu, in your order.\n- Choices are stored per client, so the desktop app and a remote browser keep separate lists.\n- After a change, the window reloads once, because bb registers footer items when the app loads.\n- Icons open Settings through the plugin SDK, so they keep working when bb changes its Settings routes. A plugin's or a project's own settings page can't be pinned.\n- Needs bb 0.51 or later."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "settings-shortcuts",
   "displayName": "Settings Shortcuts",
-  "description": "Open any bb Settings page in one click from the sidebar footer. Pick built-in sections, plugin pages or project settings and put them in your order. It opens Settings pages through bb's URLs, so a bb update can break it until the plugin is updated.",
+  "description": "Open any bb Settings section in one click from the sidebar footer. Pick from General, Providers, Appearance, Projects and the other built-in sections and put them in your order. It uses bb's plugin API for this, so it keeps working when bb changes its Settings pages.",
   "icon": "Zap",
   "tags": [
     "settings",
@@ -23,8 +23,8 @@
     }
   },
   "screenshots": [
-    "https://raw.githubusercontent.com/alexkli/bb-plugin-settings-shortcuts/v1.0.0/docs/footer.png",
-    "https://raw.githubusercontent.com/alexkli/bb-plugin-settings-shortcuts/v1.0.0/docs/settings.png"
+    "https://raw.githubusercontent.com/alexkli/bb-plugin-settings-shortcuts/v1.1.0/docs/footer.png",
+    "https://raw.githubusercontent.com/alexkli/bb-plugin-settings-shortcuts/v1.1.0/docs/settings.png"
   ],
   "overview": "./overview/settings-shortcuts.md"
 }
