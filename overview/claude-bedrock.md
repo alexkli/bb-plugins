@@ -1,7 +1,7 @@
 ## What you get
 
 - **Claude Code on Amazon Bedrock**, a second Claude Code provider next to bb's own. Threads bill your AWS account through Amazon Bedrock instead of an Anthropic login.
-- Everything bb's Claude Code provider does: plan mode, approvals and permission modes, subagents and workflows, skills, rewind and fork, compaction and the context meter.
+- Everything bb's Claude Code provider does: plan mode, approvals and permission modes, subagents and workflows, skills, input forms from MCP servers, rewind and fork, compaction and the context meter.
 - The Bedrock models Claude Code reports in the model picker, including inference profiles such as us.anthropic.claude-opus-5-5.
 - Estimated spend in the Provider usage panel and footer: this month and today, against a monthly budget you set, with a price factor for negotiated Bedrock pricing.
 - Each thread's **session cost** in the context-window popup under the prompt.
@@ -17,7 +17,7 @@ A weekly job in the plugin's repository picks up new bb releases of the provider
 
 ## Requirements
 
-- bb 0.49 or later
+- bb 0.51 or later
 - Claude Code installed on the machine; Node.js for the spend estimate
 - Access to the Anthropic models on Amazon Bedrock, with a Bedrock API key or AWS credentials. On macOS the plugin can also read the key from the keychain.
 

@@ -1,6 +1,6 @@
 ## What you get
 
-- **Claude Code on GitHub Copilot**, a second Claude Code provider next to bb's own. It keeps bb's Claude Code features, such as plan mode, and runs on your GitHub Copilot subscription instead of an Anthropic login.
+- **Claude Code on GitHub Copilot**, a second Claude Code provider next to bb's own. It keeps bb's Claude Code features, such as plan mode and input forms from MCP servers, and runs on your GitHub Copilot subscription instead of an Anthropic login.
 - Every Copilot chat model in the model picker: Claude, plus GPT, Gemini, Grok and others through copilot-api's Messages translation.
 - A settings page for GitHub sign-in with a device code, copilot-api start and stop (plus an expandable advanced `config.json` editor), bb's standard Claude Code options, an optional **Prompt on sandbox escape** toggle, and the Copilot models behind Claude Code's opus, sonnet and haiku aliases.
 - A **Copilot usage** page with copilot-api's token and cost dashboard. It also works from bb on a phone.
@@ -16,7 +16,7 @@ The plugin runs its own copy of copilot-api (https://github.com/caozhiyuan/copil
 
 - A GitHub Copilot subscription. Model availability and premium-request use follow your Copilot plan.
 - Claude Code, with `claude` on PATH
-- bb 0.49 or later
+- bb 0.51 or later
 
 ## Based on bb's Claude Code provider
 
