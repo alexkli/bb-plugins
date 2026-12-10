@@ -1,7 +1,7 @@
 {
   "id": "claude-copilot",
   "displayName": "Claude Code on GitHub Copilot",
-  "description": "Run threads with the Claude Code harness on your GitHub Copilot subscription, including any model Copilot offers.",
+  "description": "Run threads with the Claude Code harness on your GitHub Copilot subscription, including any model Copilot offers, plus models from other Anthropic- or OpenAI-compatible endpoints.",
   "icon": {
     "url": "https://raw.githubusercontent.com/alexkli/bb-plugin-claude-copilot/v1.0.1/icons/claude-copilot.png"
   },
